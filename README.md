@@ -29,7 +29,7 @@ No backend, no server setup, no crying over API routes.
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/adrianhajdin/ai-resume-analyzer.git
+git clone https://github.com/sharjeel0x/ai-resume-analyzer
 cd ai-resume-analyzer
 npm install
 npm run dev
