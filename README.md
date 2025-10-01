@@ -5,7 +5,7 @@ All frontend. No backend pain. Just React + some cool tools.
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **React + TypeScript + Vite** → the usual modern frontend trio  
 - **Tailwind CSS** → styling without the headache  
@@ -14,7 +14,7 @@ All frontend. No backend pain. Just React + some cool tools.
 
 ---
 
-## ⚡ How It Works
+## How It Works
 
 - User uploads a resume (saved with Puter.js)  
 - Paste a job description  
@@ -26,7 +26,7 @@ No backend, no server setup, no crying over API routes.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 git clone https://github.com/sharjeel0x/ai-resume-analyzer
